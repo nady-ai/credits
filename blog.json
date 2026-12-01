@@ -38,7 +38,8 @@
     "toxic-relationships",
     "raise-your-standards",
     "mohamed-alabbar",
-    "procrastination"
+    "procrastination",
+    "budgeting"
   ],
   "shorts": [
     "buffett--07-story-olympus",
@@ -87,6 +88,7 @@
     "raise-your-standards": "أرفع-من-مقاييسك-كيف-تحصل-علي-الحد-الأقصي-من-النعم-في-حياتك",
     "mohamed-alabbar": "محمد-العبار-وكيف-تبني-برج-خليفة-الخاص-بك",
     "procrastination": "تخلى-عن-الجودة-المتواضعة-وتعلم-كيف-تتخلص-من-التأجيل-والتسويف",
+    "budgeting": "أفضل-3-انظمة-لإدارة-المال-مهما-كان-مستواك-المادي",
     "buffett--07-story-olympus": "فضيحة-olympus-الفلوس-راحت-فين",
     "buffett--06-story-ratner": "أغلى-نكتة-في-تاريخ-البيزنس-حوالي-500-مليون-جنيه-إسترليني",
     "buffett--05-why-overbooking": "ليه-شركات-الطيران-بتبيع-تذاكر-لركاب-أكتر-من-عدد-كراسي-الطيارة-نفسها",
@@ -131,5 +133,5 @@
     "people": "مواضيع/شخصيات",
     "self": "مواضيع/تطوير-الذات"
   },
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
 }
