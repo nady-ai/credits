@@ -773,6 +773,36 @@ h3 {
   font-size: 0.8rem;
   margin: 0;
 }
+/* «عرض المزيد» (Nady, 5 Dec 2026): the short articles after the newest 6, in the page behind a native <details>; a pill like the
+   topics row, centred under the grid; once open the button goes and the rest of the grid follows at the same gap */
+.more-shorts {
+  margin-block-start: 20px;
+}
+.more-shorts > summary {
+  display: block;
+  inline-size: fit-content;
+  margin-inline: auto;
+  list-style: none;
+  cursor: pointer;
+  font-family: var(--head);
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 10px 28px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  color: var(--heading, inherit);
+  background: var(--card, #fff);
+}
+.more-shorts > summary::-webkit-details-marker {
+  display: none;
+}
+.more-shorts > summary:hover,
+.more-shorts > summary:focus-visible {
+  border-color: currentColor;
+}
+.more-shorts[open] > summary {
+  display: none;
+}
 .cat-title {
   margin-block: 8px 24px;
 }
