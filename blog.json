@@ -45,6 +45,7 @@
     "luck"
   ],
   "shorts": [
+    "encryption--02-story-koryolink",
     "ai-edge--07-story-poyais",
     "ai-edge--06-story-emirates",
     "ai-edge--05-why-mcdonalds",
@@ -101,6 +102,7 @@
     "nikola-tesla": "نيكولا-تسلا-العبقرية-وحدها-لا-تكفي",
     "saying-no": "كلمة-من-حرفين-تنقذ-حياتك-تعلم-كيف-تقول-لا",
     "luck": "تميمة-الحظ-ما-بين-الفرص-والمؤهلات",
+    "encryption--02-story-koryolink": "شركة-مصرية-في-كوريا-الشمالية",
     "ai-edge--07-story-poyais": "الراجل-ده-باع-أراضي-في-دولة-مش-موجودة-أصلا",
     "ai-edge--06-story-emirates": "emirates-بدأت-بطيارتين-متأجرين-وبقت-بتكسب-أكتر-من-5-مليار-دولار-في-السنة",
     "ai-edge--05-why-mcdonalds": "mcdonalds-مش-شركة-أكل-الأرقام-بتقول-إنها-شركة-عقارات",
@@ -151,5 +153,5 @@
     "people": "مواضيع/شخصيات",
     "self": "مواضيع/تطوير-الذات"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-12"
 }
