@@ -45,6 +45,7 @@
     "luck"
   ],
   "shorts": [
+    "encryption--04-story-souq",
     "encryption--03-why-google-apple",
     "encryption--02-story-koryolink",
     "ai-edge--07-story-poyais",
@@ -103,6 +104,7 @@
     "nikola-tesla": "نيكولا-تسلا-العبقرية-وحدها-لا-تكفي",
     "saying-no": "كلمة-من-حرفين-تنقذ-حياتك-تعلم-كيف-تقول-لا",
     "luck": "تميمة-الحظ-ما-بين-الفرص-والمؤهلات",
+    "encryption--04-story-souq": "ياهو-اختارت-مكتوب-وخسرت-سوق",
     "encryption--03-why-google-apple": "ليه-جوجل-بتدفع-ل-apple",
     "encryption--02-story-koryolink": "شركة-مصرية-في-كوريا-الشمالية",
     "ai-edge--07-story-poyais": "الراجل-ده-باع-أراضي-في-دولة-مش-موجودة-أصلا",
@@ -155,5 +157,5 @@
     "people": "مواضيع/شخصيات",
     "self": "مواضيع/تطوير-الذات"
   },
-  "updated": "2026-12-13"
+  "updated": "2026-12-15"
 }
