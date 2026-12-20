@@ -45,6 +45,7 @@
     "luck"
   ],
   "shorts": [
+    "encryption--06-story-salad-oil",
     "encryption--05-why-ikea",
     "encryption--04-story-souq",
     "encryption--03-why-google-apple",
@@ -105,6 +106,7 @@
     "nikola-tesla": "نيكولا-تسلا-العبقرية-وحدها-لا-تكفي",
     "saying-no": "كلمة-من-حرفين-تنقذ-حياتك-تعلم-كيف-تقول-لا",
     "luck": "تميمة-الحظ-ما-بين-الفرص-والمؤهلات",
+    "encryption--06-story-salad-oil": "خدع-51-بنك-بتانكات-مياه",
     "encryption--05-why-ikea": "تأثير-ikea-في-علم-النفس",
     "encryption--04-story-souq": "ياهو-اختارت-مكتوب-وخسرت-سوق",
     "encryption--03-why-google-apple": "ليه-جوجل-بتدفع-ل-apple",
@@ -159,5 +161,5 @@
     "people": "مواضيع/شخصيات",
     "self": "مواضيع/تطوير-الذات"
   },
-  "updated": "2026-12-17"
+  "updated": "2026-12-20"
 }
